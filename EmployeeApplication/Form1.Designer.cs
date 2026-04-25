@@ -148,7 +148,7 @@
             this.dataGridEmployee.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dataGridEmployee.Location = new System.Drawing.Point(257, 66);
             this.dataGridEmployee.Name = "dataGridEmployee";
-            this.dataGridEmployee.Size = new System.Drawing.Size(332, 267);
+            this.dataGridEmployee.Size = new System.Drawing.Size(446, 267);
             this.dataGridEmployee.TabIndex = 11;
             // 
             // frmEmployeeDatabase
@@ -156,7 +156,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ActiveCaption;
-            this.ClientSize = new System.Drawing.Size(601, 351);
+            this.ClientSize = new System.Drawing.Size(725, 401);
             this.Controls.Add(this.dataGridEmployee);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.btnSubmit);

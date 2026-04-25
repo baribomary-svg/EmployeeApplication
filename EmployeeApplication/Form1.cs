@@ -23,7 +23,7 @@ namespace EmployeeApplication
 
             dataGridEmployee.Columns[0].Name = "Employee ID";
             dataGridEmployee.Columns[1].Name = "First Name";
-            dataGridEmployee.Columns[2].Name = "last Name";
+            dataGridEmployee.Columns[2].Name = "Last Name";
             dataGridEmployee.Columns[3].Name = "Position";
 
         }

@@ -34,8 +34,8 @@ namespace EmployeeApplication
 
         public string LastName
         {
-            get { return firstName; }
-            set { firstName = value; }
+            get { return lastName; }
+            set { lastName = value; }
         }
 
         public string Position
